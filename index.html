@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casse-Briques</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Casse-Briques</h1>
+        <div class="game-info">
+            <div>Score: <span id="score">0</span></div>
+            <div>Vies: <span id="lives">3</span></div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div class="controls">
+            <p>Utilisez les flèches ← → ou la souris pour déplacer la raquette</p>
+            <button id="startBtn">Démarrer</button>
+            <button id="restartBtn" style="display: none;">Recommencer</button>
+        </div>
+        <div id="message" class="message"></div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
